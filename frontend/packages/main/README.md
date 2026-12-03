@@ -17,9 +17,13 @@ This package hosts the unified frontend app. The legacy `frontend` codebase has 
 - `/admin/evaluation/evaluator` — legacy Evaluator list.
 
 ## Development
+
+From the repository root, install the workspace dependencies and build the flow editor before starting the app.
+
 ```bash
-cd frontend_studio
-npm install
+cd frontend
+npm ci
+npm run build:flow
 npm run dev -w packages/main
 ```
 
