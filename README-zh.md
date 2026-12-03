@@ -8,12 +8,9 @@
 
 [English](./README.md) | 中文
 
-
-
 ## 项目背景
 
 Spring AI Alibaba Admin 是一个基于 Spring AI Alibaba 的 AI Agent 开发与评估平台，旨在为开发者和企业提供完整的 AI Agent 生命周期管理解决方案。平台支持从 Prompt 工程、数据集管理、评估器配置到实验执行和结果分析的完整工作流，帮助用户快速构建、测试和优化 AI Agent 应用。
-
 
 ## 核心功能
 
@@ -64,8 +61,6 @@ Spring AI Alibaba Admin 是一个基于 Spring AI Alibaba 的 AI Agent 开发与
 - ☕ **Java 17+** (用于源码运行) + **Maven**: 3.8+
 - 🌐 **AI 模型提供商 API 密钥**，支持OpenAI、DashScope、DeepSeek
 
-
-
 ### 从源码运行
 
 #### 1. 克隆项目 
@@ -90,18 +85,31 @@ nacos:
 ```
 
 ### 4. 启动SAA Admin
-在根目录下，执行启动脚本。该脚本会帮助您启动好数据库相关的服务
+
+#### 4.1 启动中间件服务
+在项目根目录下，进入 `docker/middleware` 目录并执行启动脚本来启动所需的中间件服务（MySQL、Elasticsearch、Nacos、Redis、RocketMQ）：
 
 ```bash
-sh start.sh
+cd docker/middleware
+sh run.sh
 ```
-spring-ai-alibaba-admin-server-start 目录下启动应用程序
+#### 4.2 启动后端服务
+进入 `spring-ai-alibaba-admin-server-start` 目录并启动应用程序：
+
 ```bash
 mvn spring-boot:run
 ```
+#### 4.3 启动前端服务
+在项目根目录下进入 `frontend` 目录，阅读对应的README，安装相关依赖以及进行环境配置后，启动服务：
+
+```bash
+cd packages/main
+npm run dev
+```
+
 ### 5. 访问应用
 
-打开浏览器访问 http://localhost:8080/admin 即可使用 SAA Admin 平台。
+打开浏览器访问 http://localhost:8000 即可使用 SAA Admin 平台。
 
 至此，您已经可以在平台中对prompt进行管理、调试、评估、可观测。如果您期望Spring AI Alibaba Agent应用能够集成Nacos以实现prompt加载以及动态更新，并且观测线上的运行情况，可以参照第六步配置您的 AI Agent 应用。
 
@@ -193,6 +201,3 @@ mvn spring-boot:run
 ## 贡献指南
 
 欢迎提交Issue和Pull Request来帮助改进项目。
-
- 
- 

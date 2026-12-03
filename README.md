@@ -1,4 +1,4 @@
-# This repository is now part of the [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba/tree/main/spring-ai-alibaba-admin) project. The source code has been fully migrated, please submit and follow updates there.
+# Spring AI Alibaba Admin
 
 > Spring AI Alibaba Repo: https://github.com/alibaba/spring-ai-alibaba
 >
@@ -85,19 +85,28 @@ nacos:
 ```
 
 ### 4. Start SAA Admin
-Execute the startup script in the root directory. This script will help you start the database-related services
+#### 4.1 Start Middleware Services
+Navigate to the `docker/middleware` directory in the project root and execute the startup script to launch the required middleware services (MySQL, Elasticsearch, Nacos, Redis, RocketMQ):
 
 ```bash
-sh start.sh
+cd docker/middleware
+sh run.sh
 ```
-Start the application in the spring-ai-alibaba-admin-server-start directory
+#### 4.2 Start Backend Service
+Navigate to the `spring-ai-alibaba-admin-server-start` directory and start the application:
 ```bash
 mvn spring-boot:run
+```
+#### 4.3 Start Frontend Service
+Navigate to the `frontend` directory in the project root, read the corresponding README to install dependencies and configure the environment, then start the service:
+```bash
+cd packages/main
+npm run dev
 ```
 
 ### 5. Access the Application
 
-Open your browser and visit http://localhost:8080 to use the SAA Admin platform.
+Open your browser and visit http://localhost:8000 to use the SAA Admin platform.
 
 At this point, you can already manage, debug, evaluate, and observe prompts on the platform. If you expect your Spring AI Alibaba Agent application to integrate with Nacos for prompt loading and dynamic updates, and observe the online running status, you can refer to step 6 to configure your AI Agent application.
 
@@ -189,5 +198,3 @@ This project is open source under the Apache License 2.0 license.
 ## Contributing
 
 We welcome submitting Issues and Pull Requests to help improve the project.
-
- 

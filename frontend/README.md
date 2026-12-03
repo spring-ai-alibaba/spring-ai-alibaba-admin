@@ -82,7 +82,6 @@ On Windows (PowerShell):
 Copy-Item .env.example .env
 ```
 
-
 ```
 # Web server URL
 WEB_SERVER="http://127.0.0.1:8080"
@@ -100,7 +99,6 @@ DEFAULT_PASSWORD=123456
 Finally, run the development server:
 
 ```bash
-cd main
 npm run dev
 ```
 
