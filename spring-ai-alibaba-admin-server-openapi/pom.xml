@@ -11,11 +11,11 @@
     <artifactId>spring-ai-alibaba-admin-server-openapi</artifactId>
     <name>Spring AI Alibaba Admin Server OpenAPI</name>
     <description>OpenAPI of admin server.</description>
-    <url>https://github.com/alibaba/spring-ai-alibaba</url>
+    <url>https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin</url>
     <scm>
-        <connection>git://github.com/alibaba/spring-ai-alibaba.git</connection>
-        <developerConnection>git@github.com:alibaba/spring-ai-alibaba.git</developerConnection>
-        <url>https://github.com/alibaba/spring-ai-alibaba</url>
+        <connection>scm:git:https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin.git</connection>
+        <developerConnection>scm:git:git@github.com:spring-ai-alibaba/spring-ai-alibaba-admin.git</developerConnection>
+        <url>https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin</url>
     </scm>
 
     <properties>

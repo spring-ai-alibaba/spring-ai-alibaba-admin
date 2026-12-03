@@ -23,7 +23,7 @@
     <packaging>pom</packaging>
     <name>Spring AI Alibaba Admin</name>
     <description>Server implementation of admin</description>
-    <url>https://github.com/alibaba/spring-ai-alibaba</url>
+    <url>https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin</url>
 
     <modules>
         <module>spring-ai-alibaba-admin-server-start</module>
@@ -33,9 +33,9 @@
     </modules>
 
     <scm>
-        <connection>git://github.com/alibaba/spring-ai-alibaba.git</connection>
-        <developerConnection>git@github.com:alibaba/spring-ai-alibaba.git</developerConnection>
-        <url>https://github.com/alibaba/spring-ai-alibaba</url>
+        <connection>scm:git:https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin.git</connection>
+        <developerConnection>scm:git:git@github.com:spring-ai-alibaba/spring-ai-alibaba-admin.git</developerConnection>
+        <url>https://github.com/spring-ai-alibaba/spring-ai-alibaba-admin</url>
     </scm>
 
     <properties>
